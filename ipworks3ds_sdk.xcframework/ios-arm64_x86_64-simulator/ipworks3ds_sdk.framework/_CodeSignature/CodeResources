@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		7dlI2+7s43DzPs0PvHb0o1iDBE0=
+		HTHyGFPybGCmzgpQTqbw4ateYJk=
 		</data>
 		<key>Headers/ipworks3ds_sdk-Swift.h</key>
 		<data>
@@ -18,7 +18,7 @@
 		</data>
 		<key>Modules/ipworks3ds_sdk.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		OIJWmHEIhwpwsg2+uR+XdxuRb7A=
+		B28Rbg3XLc3GaSNMXmntp/8RUus=
 		</data>
 		<key>Modules/ipworks3ds_sdk.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -34,11 +34,11 @@
 		</data>
 		<key>Modules/ipworks3ds_sdk.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		T5LcRdIBN/crJdP57NwvhbSMU6c=
+		NgP9c0S2bAJZE7b/zM/sDBP3bdc=
 		</data>
 		<key>Modules/ipworks3ds_sdk.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		OIJWmHEIhwpwsg2+uR+XdxuRb7A=
+		B28Rbg3XLc3GaSNMXmntp/8RUus=
 		</data>
 		<key>Modules/ipworks3ds_sdk.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -54,7 +54,7 @@
 		</data>
 		<key>Modules/ipworks3ds_sdk.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		excPXX2FIlnIdQFvyECIxBdI/Ps=
+		hFIBs7Uf1/2sfHRl6W0yqAlT5bA=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -91,11 +91,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			7dlI2+7s43DzPs0PvHb0o1iDBE0=
+			HTHyGFPybGCmzgpQTqbw4ateYJk=
 			</data>
 			<key>hash2</key>
 			<data>
-			VmlTIl5jBc8Ji5xY7P6KAMSAbqJ6isjmV3GDsJML1lA=
+			6XGFvp0O7vZ3FanzAxEQYdM0WgNTVQCgEZMyHxVDux0=
 			</data>
 		</dict>
 		<key>Headers/ipworks3ds_sdk-Swift.h</key>
@@ -113,11 +113,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			OIJWmHEIhwpwsg2+uR+XdxuRb7A=
+			B28Rbg3XLc3GaSNMXmntp/8RUus=
 			</data>
 			<key>hash2</key>
 			<data>
-			jbRJkIQ8nbkczIbP7HXQC4416Av7RJS6j+rr3+vpxDg=
+			R8AjBQwOORou3N2ixW7M3O4RdO7zAiQFBivZUwr3rwM=
 			</data>
 		</dict>
 		<key>Modules/ipworks3ds_sdk.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -157,22 +157,22 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			T5LcRdIBN/crJdP57NwvhbSMU6c=
+			NgP9c0S2bAJZE7b/zM/sDBP3bdc=
 			</data>
 			<key>hash2</key>
 			<data>
-			3gPtu+ahvh6kudXbHHNmFu49VMSCZnytkGvle5wxXk8=
+			ppmOIgjCihvzK3CNCkcm8hvWemNcf2LlIDwu0ZknU3Y=
 			</data>
 		</dict>
 		<key>Modules/ipworks3ds_sdk.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash</key>
 			<data>
-			OIJWmHEIhwpwsg2+uR+XdxuRb7A=
+			B28Rbg3XLc3GaSNMXmntp/8RUus=
 			</data>
 			<key>hash2</key>
 			<data>
-			jbRJkIQ8nbkczIbP7HXQC4416Av7RJS6j+rr3+vpxDg=
+			R8AjBQwOORou3N2ixW7M3O4RdO7zAiQFBivZUwr3rwM=
 			</data>
 		</dict>
 		<key>Modules/ipworks3ds_sdk.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -212,11 +212,11 @@
 		<dict>
 			<key>hash</key>
 			<data>
-			excPXX2FIlnIdQFvyECIxBdI/Ps=
+			hFIBs7Uf1/2sfHRl6W0yqAlT5bA=
 			</data>
 			<key>hash2</key>
 			<data>
-			mBqPcO0u5mUvKwMsyKhWrCZXRs9lddEElCdyyUyJVxc=
+			sTdcpBrstULS8dFZzBloMYD7ay+69MUYCyjbMrrioZc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
